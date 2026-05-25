@@ -1,0 +1,21 @@
+{
+  "name": "bankist-app",
+  "version": "1.0.0",
+  "description": "Bankist App",
+  "default": "index.html",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html --dist-dir dist --public-url ./"
+  },
+  "keywords": [],
+  "author": "Catalin Dan",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "core-js": "^3.49.0",
+    "regenerator-runtime": "^0.14.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
